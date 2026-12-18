@@ -2,13 +2,4 @@
 
 Research on primate visual attention; production software/agents for biotech. I care about clean, interpretable code, rigor and reproducibility in results and runtimes, and models tested against well-defined targets.
 
-## Projects
-
-- **[asd-neurodev-model](https://github.com/jmamodeo/asd-neurodev-model)** — Python (NumPy) neural-network model of how elevated Wnt and mTOR-activated CCL5 signaling in autism spectrum disorder could slow learning in a visual image-classification network. [doi:10.5281/zenodo.24344589](https://doi.org/10.5281/zenodo.24344589)
-- **[benchling-tools](https://github.com/jmamodeo/benchling-tools)** — Preview-then-apply CLI and a read-only-by-default MCP server for Benchling notebooks (Python; unofficial). Also on [PyPI](https://pypi.org/project/benchling-tools/) and as an agent skill on [Agensi](https://www.agensi.io/skills/benchling-tools).
-- **[image-classifier-lab](https://github.com/jmamodeo/image-classifier-lab)** — *Lessons in AI from an Image Classifier*: a Streamlit teaching lab that trains ResNet-18 in transfer or from-scratch mode, with optional Core ML export timing (Python, PyTorch).
-- **[metal-kernels](https://github.com/jmamodeo/metal-kernels)** — Metal GPU kernels for Apple silicon: MLX, PyTorch MPS, and Swift bindings, with NumPy oracles and benchmarks. Also on [PyPI](https://pypi.org/project/metal-kernels/).
-
-## Citation
-
-If you use the code, methods, or materials from these projects, please cite them using each repository's `CITATION.cff`.
+If you use code, methods, or materials from these projects, please cite them using each repository's `CITATION.cff`.
