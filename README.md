@@ -2,4 +2,7 @@
 
 Doctoral training in vision neuroscience. Senior software and AI/ML engineer. I care about clean and interpretable code, rigor and reproducibility in results, secure and dependable runtimes, and training neural networks on the right targets.
 
+- [asd-neurodev-model](https://github.com/jmamodeo/asd-neurodev-model) — [Live Demo](https://asd-neurodev-model-jdwapp8iscd6i2jjpq2ebss.streamlit.app/)
+- [image-classifier-lab](https://github.com/jmamodeo/image-classifier-lab) — [Live Demo](https://image-classifier-lab-bzecdzxb5ifvxxy7zmbv8s.streamlit.app/)
+
 If you use any code, materials, or methods from these projects, please cite them using each repository's `CITATION.cff`.
