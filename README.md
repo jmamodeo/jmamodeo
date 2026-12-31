@@ -1,6 +1,6 @@
 # John Amodeo
 
-Doctoral training in vision neuroscience. Experience as software and AI/ML engineer. I care about clean and interpretable code, rigorous and reproducible analyses, secure and stable runtimes, and understanding biological and artificial neural networks.
+NeuroAI researcher. Doctoral training in vision neuroscience; industry experience as senior software and AI/ML engineer. I like rigorous and reproducible analyses, robust pipelines and runtimes, black coffee, and any piece of elegant software.
 
 - [image-classifier-lab](https://github.com/jmamodeo/image-classifier-lab) — [Live Demo](https://image-classifier-lab-bzecdzxb5ifvxxy7zmbv8s.streamlit.app/)
 - [asd-neurodev-model](https://github.com/jmamodeo/asd-neurodev-model) — [Live Demo](https://asd-neurodev-model-jdwapp8iscd6i2jjpq2ebss.streamlit.app/)
