@@ -4,5 +4,6 @@ NeuroAI researcher. Doctoral training in vision neuroscience; industry experienc
 
 - [image-classifier-lab](https://github.com/jmamodeo/image-classifier-lab) — [Live Demo](https://image-classifier-lab-bzecdzxb5ifvxxy7zmbv8s.streamlit.app/)
 - [asd-neurodev-model](https://github.com/jmamodeo/asd-neurodev-model) — [Live Demo](https://asd-neurodev-model-jdwapp8iscd6i2jjpq2ebss.streamlit.app/)
+- [pictophone-synthesizer](https://github.com/jmamodeo/pictophone-synthesizer) — [Live Demo](https://pictophone-synthesizer-oqbfqe2hhgyrqkzgpk778f.streamlit.app/)
 
 If you use any code, materials, or methods from these projects, please cite them using each repository's `CITATION.cff`.
